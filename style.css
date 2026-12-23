@@ -29,6 +29,7 @@ header strong { margin-right: auto; }
 header a { display: inline-block; padding: .3rem 0; color: var(--soft); text-decoration: none; }
 header a:hover { color: var(--ink); text-decoration: underline; }
 header a[aria-current] { color: var(--ink); box-shadow: 0 2px 0 var(--accent); }
+@media (max-width: 26rem) { header .wrap { column-gap: 1rem; } }
 main.wrap { padding-block: 3.5rem 4rem; }
 h1 { margin: 0 0 .75rem; font-size: clamp(2rem, 6vw, 2.6rem); line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
 h2 { margin: 2.25rem 0 .3rem; font-size: 1.12rem; line-height: 1.35; }
@@ -47,3 +48,11 @@ code { font-size: .88em; overflow-wrap: anywhere; }
 .apps a { display: inline-block; padding: .2rem 0; margin-right: 1.25rem; }
 footer { border-top: 1px solid var(--line); color: var(--soft); font-size: .9rem; }
 footer .wrap { padding-block: 1.5rem 3rem; }
+.smallprint { --tint: #14161a; --tint-dark: #ffec3d; }
+.fermata { --tint: #b83a1a; --tint-dark: #ff9a80; }
+.kettle { --tint: #1f47b0; --tint-dark: #7fa2f5; }
+.foreword { --tint: #1746c8; --tint-dark: #8fb0ff; }
+.unspool { --tint: #cf2e22; --tint-dark: #f2594b; }
+.counterfoil { --tint: #15596a; --tint-dark: #8fd0d8; }
+.platen { --tint: #6e2a64; --tint-dark: #d9a3d0; }
+.straggler { --tint: #4d6424; --tint-dark: #b9cc87; }
