@@ -62,3 +62,8 @@ footer .wrap { padding-block: 1.5rem 3rem; }
 .someonefirst { --tint: #9a5f2b; --tint-dark: #e0a266; }
 .burr { --tint: #b8155f; --tint-dark: #f24c96; }
 .clayback { --tint: #a74220; --tint-dark: #e78045; }
+.countershot { --tint: #d62f14; --tint-dark: #ff5a36; }
+.foldedstrip { --tint: #a31204; --tint-dark: #ff7a66; }
+.typeascarf { --tint: #1f4fa8; --tint-dark: #93b4f0; }
+.glassbyear { --tint: #1a3080; --tint-dark: #a9b9f2; }
+.crispair { --tint: #a8480f; --tint-dark: #f5a067; }
